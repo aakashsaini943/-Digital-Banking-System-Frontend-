@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #020617, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #e5e7eb;
+}
+
+.bank-container {
+  width: 100%;
+  max-width: 420px;
+  background: #020617;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 30px 90px rgba(0,0,0,.85);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #38bdf8;
+}
+
+.user {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.balance-section {
+  margin: 24px 0;
+  padding: 20px;
+  border-radius: 14px;
+  background: #020617;
+  border: 1px solid #334155;
+  text-align: center;
+}
+
+.balance-section h1 {
+  color: #22c55e;
+  margin-top: 8px;
+}
+
+.action-section input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.action-section button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.deposit {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.withdraw {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+#message {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.history-section {
+  margin-top: 24px;
+}
+
+.history-section ul {
+  list-style: none;
+  padding: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.history-section li {
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}

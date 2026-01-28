@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Banking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bank-container">
+  <header>
+    <h2>🏦 MyBank</h2>
+    <span class="user">Welcome, Akash</span>
+  </header>
+
+  <section class="balance-section">
+    <p>Available Balance</p>
+    <h1>₹ <span id="balance">10000</span></h1>
+  </section>
+
+  <section class="action-section">
+    <input type="number" id="amount" placeholder="Enter amount" />
+    <button class="deposit" onclick="deposit()">Deposit</button>
+    <button class="withdraw" onclick="withdraw()">Withdraw</button>
+    <p id="message"></p>
+  </section>
+
+  <section class="history-section">
+    <h3>Transaction History</h3>
+    <ul id="transactions"></ul>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
